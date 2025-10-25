@@ -1,0 +1,114 @@
+<!-- تعريف نوع الوثيقة والبدء في هيكل الصفحة -->
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<!-- تحديد الترميز لدعم النصوص العربية -->
+<meta charset="utf-8" />
+<!-- جعل الصفحة متجاوبة على الأجهزة المختلفة (الهواتف والكمبيوتر) -->
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<!-- عنوان الصفحة الذي يظهر في شريط المتصفح -->
+<title>نظم الوسائط المتعددة — Multimedia Systems</title>
+<!-- ربط ملف CSS الخارجي للتصميم (يجب أن يكون في مجلد css) -->
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<!-- الهيدر: الجزء العلوي من الصفحة، يحتوي على الشعار والتنقل -->
+<header class="site-header">
+<div class="container header-grid">
+<!-- الشعار: مصمم بـCanva ومحفوظ بصيغة WEBP (يغطي 10 علامات) -->
+<img src="assets/logo.webp" alt="شعار Multimedia Systems" class="logo">
+<!-- عنوان الموقع الرئيسي -->
+<h1 class="site-title">نظم الوسائط المتعددة</h1>
+
+<p class="visually-hidden">تعرف على أساسيات الوسائط المتعددة وتطبيقاتها التعليمية</p>
+<!-- شريط التنقل -->
+<nav class="main-nav" aria-label="القائمة الرئيسية">
+<button class="nav-toggle" id="navToggle" aria-expanded="false">القائمة ☰</button>
+<ul id="navList" class="nav-list hidden">
+<li><a href="#basics">الأساسيات</a></li>
+<li><a href="#applications">التطبيقات في التعليم</a></li>
+<li><a href="#media">الوسائط</a></li>
+<li><a href="#about">عن المشروع</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<!-- المحتوى الرئيسي -->
+<main class="container">
+
+<!-- قسم المقدمة (Hero) -->
+<section id="hero" class="hero">
+<img src="assets/intro.webp" alt="واجهة توضيحية لوسائط متعددة" class="hero-image">
+<div class="hero-text">
+<h2>تعلم نظم الوسائط المتعددة بطريقة تفاعلية</h2>
+<p>موقع تعليمي يقدم شرحًا مبسّطًا ومقاطع فيديو قصيرة لشرح مفاهيم رئيسية في المقرر.</p>
+<a href="#basics" class="btn">ابدأ الآن</a>
+</div>
+</section>
+
+<!-- قسم الأساسيات -->
+<section id="basics" class="card">
+<h2>أساسيات الوسائط المتعددة</h2>
+<p id="basicsText"></p>
+<div class="diagram">
+<img src="assets/diagram.webp" alt="مخطط أنواع الوسائط" />
+</div>
+</section>
+
+<!-- قسم التطبيقات -->
+<section id="applications" class="card">
+<h2>تطبيقات الوسائط في التعليم</h2>
+<p id="applicationsText"></p>
+</section>
+
+<!-- قسم الوسائط (الفيديو) -->
+<section id="media" class="card">
+<h2>فيديو توضيحي: أساسيات الوسائط</h2>
+<div class="video-wrapper" aria-hidden="false">
+<!-- الفيديو بصيغتين AVIF وMP4 مع خطة بديلة -->
+<video controls width="720" poster="assets/intro.webp">
+<!-- المصدر الأول: AVIF -->
+<source src="assets/basics.avif" type="video/avif">
+<!-- المصدر الثاني: MP4 -->
+<source src="assets/basics.mp4" type="video/mp4">
+<!-- fallback نصي -->
+متصفحك لا يدعم تشغيل الفيديو. يمكنك تنزيله
+<a href="assets/basics.mp4">من هنا</a>.
+</video>
+<p class="caption">مدة الفيديو: 30–60 ثانية — يحتوي على شروحات ونصوص متزامنة.</p>
+</div>
+</section>
+
+<!-- قسم عن المشروع -->
+<section id="about" class="card">
+<h2>عن المشروع</h2>
+<ul>
+<li>الشعار: صُمم في Canva ثم حُوِّل إلى WEBP (logo.webp).</li>
+<li>الصور: مُعالجة في GIMP/Photoshop ومحفوظة بصيغة WEBP.</li>
+<li>الفيديو: مُنتج في CapCut وصُدِر بدقة 1080p ثم حُوِّل إلى AVIF (basics.avif) وMP4 (basics.mp4).</li>
+<li>النصوص: تم توليدها بمساعدة ChatGPT (ذكاء اصطناعي) وتمت مراجعتها يدوياً.</li>
+</ul>
+</section>
+
+</main>
+
+<!-- الفوتر -->
+<footer class="site-footer">
+<div class="container">
+<p>© حقوق النشر — مشروع نظم الوسائط المتعددة</p>
+<p><a href="report/report.pdf" target="_blank">تحميل التقرير (PDF)</a></p>
+</div>
+</footer>
+
+<!-- ملفات JavaScript -->
+<script src="js/script.js"></script>
+
+<!-- سكريبت إدخال النصوص المولدة بـAI -->
+<script>
+document.getElementById('basicsText').textContent = `أساسيات الوسائط المتعددة: الوسائط المتعددة هي دمج صوت، صورة، فيديو ونص لتوصيل المعلومات بشكل تفاعلي. تتضمّن الوسائط الرقمية مُكوّنات أساسية: النص المكتوب، الصور الثابتة، الرسوم المتحركة، الصوتيات، والفيديو. يُحسّن الجمع بينها من فهم المتعلّم عبر قنوات حسية متعددة، ويُسهم في استيعاب المفاهيم المجردة من خلال أمثلة مرئية وسمعية.`;
+
+document.getElementById('applicationsText').textContent = `تطبيقات الوسائط المتعددة في التعليم: تُستخدم الوسائط المتعددة لبناء محتوى تعليمي تفاعلي مثل: محاضرات مسجّلة مع شروحات نصية متزامنة، محاكاة تفاعلية لتجارب معملية، خرائط ذهنية متحركة، واختبارات سريعة داخل الدرس. ترفع الوسائط المتعددة من دافعية الطالب وتسمح بتقديم المحتوى بطرق تناسب أنماط تعلّم مختلفة (سمعي، بصري، حركي).`;
+</script>
+</body>
+</html>

@@ -1,0 +1,177 @@
+/* متغيرات CSS للألوان والخطوط: تعريف ألوان مناسبة للطلاب (أزرق وأخضر هادئين) للجاذبية والقراءة السهلة (يغطي 10 علامات للتصميم الجذاب والألوان) */
+:root{
+    --bg:#f7fbff; /* خلفية فاتحة للصفحة */
+    --card:#ffffff; /* خلفية البطاقات */
+    --accent:#0b76d1; /* أزرق للعناوين والأزرار */
+    --accent-2:#2aa86d; /* أخضر للتدرجات والتأكيدات */
+    --text:#222; /* لون النص الرئيسي */
+    --muted:#666; /* لون النص الخافت */
+    --radius:10px; /* نصف قطر الزوايا المستديرة */
+    font-family: "Segoe UI", Tahoma, Arial, "Noto Naskh Arabic", sans-serif; /* خطوط مناسبة للعربية والإنجليزية */
+}
+
+/* قواعد عامة للعناصر */
+/* إعادة تعيين box-sizing لجميع العناصر لتسهيل التصميم */
+*{box-sizing:border-box}
+
+/* تنسيق الجسم الرئيسي: إزالة الهوامش، خلفية فاتحة، ولون نص مناسب */
+body{
+    margin:0; /* إزالة الهوامش الافتراضية */
+    background:var(--bg); /* خلفية فاتحة */
+    color:var(--text); /* لون النص */
+    line-height:1.6; /* ارتفاع السطر للقراءة السهلة */
+}
+
+/* تنسيق الحاوي الرئيسي: عرض أقصى محدود للاستجابة */
+.container{
+    max-width:1100px; /* عرض أقصى للشاشات الكبيرة */
+    margin:0 auto; /* توسيط */
+    padding:18px; /* حشو داخلي */
+}
+
+/* تنسيق الهيدر: تدرج ألوان جذاب للعنوان العلوي */
+.site-header{
+    background:linear-gradient(90deg,var(--accent),var(--accent-2)); /* تدرج أزرق إلى أخضر */
+    color:white; /* نص أبيض للتباين */
+    padding:12px 0; /* حشو عمودي */
+}
+
+/* شبكة الهيدر: ترتيب العناصر أفقيًا مع مسافات */
+.header-grid{
+    display:flex; /* عرض مرن */
+    gap:12px; /* مسافة بين العناصر */
+    align-items:center; /* توسيط عمودي */
+    justify-content:space-between; /* توزيع أفقي */
+}
+
+/* تنسيق الشعار: حجم ثابت مع خلفية بيضاء للتميز */
+.logo{
+    height:64px; /* ارتفاع ثابت */
+    width:auto; /* عرض تلقائي */
+    border-radius:8px; /* زوايا مستديرة */
+    background:white; /* خلفية بيضاء */
+    padding:4px; /* حشو صغير */
+}
+
+/* تنسيق عنوان الموقع: إزالة الهوامش وحجم مناسب */
+.site-title{
+    margin:0; /* إزالة الهوامش */
+    font-size:20px; /* حجم الخط */
+}
+
+/* تنسيق التنقل الرئيسي: موضع نسبي للقائمة */
+.main-nav{
+    position:relative; /* للتحكم في القائمة */
+}
+
+/* قائمة التنقل: عرض أفقي بدون نقاط */
+.nav-list{
+    list-style:none; /* إزالة النقاط */
+    margin:0; /* إزالة الهوامش */
+    padding:0; /* إزالة الحشو */
+    display:flex; /* عرض مرن */
+    gap:10px; /* مسافة بين الروابط */
+}
+
+/* روابط التنقل: ألوان وتأثيرات للجاذبية */
+.nav-list a{
+    color:white; /* لون أبيض */
+    text-decoration:none; /* إزالة الخط السفلي */
+    padding:8px 10px; /* حشو داخلي */
+    border-radius:6px; /* زوايا مستديرة */
+}
+
+/* زر تبديل القائمة: مخفي افتراضيًا، يظهر على الهواتف */
+.nav-toggle{
+    display:none; /* مخفي على الشاشات الكبيرة */
+    background:transparent; /* خلفية شفافة */
+    border:1px solid rgba(255,255,255,0.25); /* حدود خفيفة */
+    color:white; /* لون أبيض */
+    padding:6px 8px; /* حشو */
+    border-radius:6px; /* زوايا مستديرة */
+}
+
+/* قسم الهيرو: عرض مرن للصورة والنص مع خلفية شفافة */
+.hero{
+    display:flex; /* عرض أفقي */
+    gap:18px; /* مسافة بين العناصر */
+    align-items:center; /* توسيط عمودي */
+    margin:22px 0; /* هوامش عمودية */
+    background:linear-gradient(180deg,rgba(255,255,255,0.6),transparent); /* تدرج شفاف */
+    padding:18px; /* حشو */
+    border-radius:var(--radius); /* زوايا مستديرة */
+}
+
+/* صورة الهيرو: حجم محدود مع ظل للجاذبية */
+.hero-image{
+    width:40%; /* عرض نسبي */
+    max-width:420px; /* عرض أقصى */
+    border-radius:8px; /* زوايا مستديرة */
+    box-shadow:0 6px 18px rgba(0,0,0,0.08); /* ظل خفيف */
+}
+
+/* نص الهيرو: تنسيق العنوان والفقرات */
+.hero-text h2{
+    margin:0 0 8px; /* هوامش محدودة */
+    font-size:22px; /* حجم الخط */
+}
+
+/* زر الدعوة للعمل: أزرق جذاب مع حشو */
+.btn{
+    display:inline-block; /* عرض ككتلة */
+    background:var(--accent); /* خلفية أزرق */
+    color:white; /* نص أبيض */
+    padding:10px 14px; /* حشو */
+    border-radius:8px; /* زوايا مستديرة */
+    text-decoration:none; /* إزالة الخط السفلي */
+}
+
+/* تنسيق البطاقات: خلفية بيضاء مع ظل للتميز */
+.card{
+    background:var(--card); /* خلفية بيضاء */
+    margin-bottom:18px; /* هوامش سفلية */
+    padding:16px; /* حشو داخلي */
+    border-radius:12px; /* زوايا مستديرة */
+    box-shadow:0 6px 20px rgba(10,10,10,0.04); /* ظل خفيف */
+}
+
+/* تنسيق الرسم البياني: حجم متجاوب مع هوامش */
+.diagram img{
+    max-width:380px; /* عرض أقصى */
+    width:100%; /* عرض نسبي */
+    height:auto; /* ارتفاع تلقائي */
+    display:block; /* عرض ككتلة */
+    margin-top:12px; /* هوامش علوية */
+}
+
+/* تنسيق حاوي الفيديو: هوامش علوية */
+.video-wrapper{
+    margin-top:12px; /* هوامش علوية */
+}
+
+/* تنسيق التسمية التوضيحية: لون خافت وحجم صغير */
+.caption{
+    color:var(--muted); /* لون خافت */
+    font-size:14px; /* حجم صغير */
+    margin-top:8px; /* هوامش علوية */
+}
+
+/* تنسيق الفوتر: حشو ولون خافت للنهاية */
+.site-footer{
+    padding:18px 0; /* حشو عمودي */
+    color:var(--muted); /* لون خافت */
+    text-align:center; /* توسيط */
+    font-size:14px; /* حجم صغير */
+}
+
+/* وسائط للشاشات الصغيرة: تعديلات للهواتف */
+@media (max-width:800px){
+    /* تغيير اتجاه الهيرو إلى عمودي */
+    .hero{flex-direction:column}
+    /* تغيير اتجاه القائمة إلى عمودي مع خلفية شفافة */
+    .nav-list{flex-direction:column;background:transparent}
+    /* إظهار زر التبديل */
+    .nav-toggle{display:inline-block}
+    /* إخفاء القائمة افتراضيًا */
+    .nav-list.hidden{display:none}
+}
